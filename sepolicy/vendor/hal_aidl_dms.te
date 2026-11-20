@@ -8,7 +8,7 @@ binder_call(hal_aidl_dms_client, hal_aidl_dms_server)
 binder_call(hal_aidl_dms_server, hal_aidl_dms_client)
 binder_use(hal_aidl_dms_server)
 
-get_prop(hal_aidl_dms_default, vendor_mot_dolby_prop)
+get_prop(hal_aidl_dms_default, vendor_dolby_prop)
 
 hal_attribute_service(hal_aidl_dms, hal_aidl_dms_service)
 

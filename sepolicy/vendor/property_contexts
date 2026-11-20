@@ -1,2 +1,9 @@
-persist.vendor.audio.dolby.tws_tuning u:object_r:vendor_mot_dolby_prop:s0
-ro.vendor.dolby. u:object_r:vendor_mot_dolby_prop:s0
+persist.vendor.audio.dolby. u:object_r:vendor_dolby_prop:s0
+persist.vendor.audio.effectimplenter u:object_r:vendor_dolby_prop:s0
+persist.vendor.audio.spatializer. u:object_r:vendor_dolby_prop:s0
+persist.vendor.audio_fx.current u:object_r:vendor_dolby_prop:s0
+ro.vendor.dolby. u:object_r:vendor_dolby_prop:s0
+ro.vendor.audio.dolby. u:object_r:vendor_dolby_prop:s0
+ro.vendor.audio.spatializer. u:object_r:vendor_dolby_prop:s0
+vendor.audio.dolby. u:object_r:vendor_dolby_prop:s0
+vendor.audio.useXiaomiSpatializer u:object_r:vendor_dolby_prop:s0
