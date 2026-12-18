@@ -67,7 +67,6 @@ PRODUCT_PACKAGES += \
 DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += $(DOLBY_PATH)/vintf/dolby_framework_matrix.xml
 
 # LunarisDolby
-# Requires the Compose/AndroidX prebuilts; enable once the core Dolby stack builds.
 PRODUCT_PACKAGES += \
     LunarisDolby
 
